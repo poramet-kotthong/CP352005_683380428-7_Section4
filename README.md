@@ -1,70 +1,151 @@
 # CP352005 Computer Networks
 
-Repository สำหรับจัดเก็บงานและติดตามการส่งงานรายวิชา CP352005 Computer Networks
+**Student Repository | Academic Year 2026**
 
-## ข้อมูลนักศึกษา (Student Information)
+Repository สำหรับจัดเก็บผลงาน ติดตามความคืบหน้า และรวบรวมหลักฐานการเรียนรายวิชา CP352005 Computer Networks
 
-- ชื่อ - นามสกุล: นายปรเมธ โกฎิทอง
-- รหัสนักศึกษา: 683380428-7
-- กลุ่มเรียน: Section 4
-- อีเมลมหาวิทยาลัย: poramet.k@kkumail.com
+---
 
-## โครงสร้าง Repository
+## 1. Student Information
+
+- **Name:** นายปรเมธ โกฎิทอง
+- **Student ID:** 683380428-7
+- **Section:** 4
+- **University:** Khon Kaen University
+- **Email:** poramet.k@kkumail.com
+
+---
+
+## 2. Repository Structure
 
 ```text
 CP352005_683380428-7_Section4/
+│
 ├── ASSIGNMENTS/
 │   ├── ASS01/
 │   └── ASS02/
+│
 ├── LABORATORY/
 │   ├── LAB01/
 │   └── LAB02/
+│
 ├── CERTIFICATE/
+│
 ├── .gitignore
 └── README.md
 ```
 
-## แนวทางการจัดเก็บไฟล์
+---
+
+## 3. Assignment Tracking
+
+ตารางติดตามงานที่ได้รับมอบหมายและความคืบหน้าในการดำเนินงาน
+
+| Assignment | Description | Due Date | Status |
+|:---:|---|:---:|---|
+| ASS01 | Assignment 01 | - | Not Started |
+| ASS02 | Assignment 02 | - | Not Started |
+| ASS03 | Assignment 03 | - | Not Started |
+
+---
+
+## 4. Laboratory Tracking
+
+ตารางติดตามงานปฏิบัติการและการจัดเก็บไฟล์ประกอบการทดลอง
+
+| Laboratory | Description | Due Date | Status |
+|:---:|---|:---:|---|
+| LAB01 | Laboratory 01 | - | Not Started |
+| LAB02 | Laboratory 02 | - | Not Started |
+
+---
+
+## 5. Certificate Tracking
+
+รวบรวมใบประกาศนียบัตรและหลักฐานการผ่านหลักสูตรหรือกิจกรรมที่เกี่ยวข้องกับรายวิชา
+
+| No. | Course / Activity | Organization | Date | Status |
+|:---:|---|---|:---:|---|
+| 01 | - | - | - | Not Started |
+| 02 | - | - | - | Not Started |
+
+---
+
+## 6. Progress Overview
+
+ภาพรวมความคืบหน้าของการดำเนินงานในรายวิชา
+
+| Category | Total Tasks | Completed | Remaining |
+|---|:---:|:---:|:---:|
+| Assignments | 3 | 0 | 3 |
+| Laboratory | 2 | 0 | 2 |
+| Certificates | 0 | 0 | 0 |
+
+---
+
+## 7. Task Status Guide
+
+กำหนดสถานะการทำงานเพื่อให้สามารถติดตามความคืบหน้าได้อย่างเป็นระบบ
+
+| Status | Description |
+|---|---|
+| ⚪ Not Started | ยังไม่ได้เริ่มดำเนินการ |
+| 🟡 In Progress | กำลังดำเนินการ |
+| 🔵 Under Review | อยู่ระหว่างตรวจสอบความเรียบร้อย |
+| 🟢 Completed | ดำเนินงานเสร็จเรียบร้อยแล้ว |
+| ☑️ Submitted | ส่งงานให้อาจารย์เรียบร้อยแล้ว |
+
+---
+
+## 8. File Management Guidelines
+
+แนวทางการจัดเก็บและตั้งชื่อไฟล์ภายใน Repository
 
 ### ASSIGNMENTS
-ใช้เก็บงานที่ได้รับมอบหมาย โดยแยกตามชุดงาน เช่น `ASS01/`, `ASS02/`
-- รายงานหรือเอกสารประกอบควรใช้ไฟล์ PDF
-- ไฟล์ Cisco Packet Tracer ใช้นามสกุล `.pkt`
-- ตั้งชื่อไฟล์เป็นภาษาอังกฤษ ตัวเลข และเครื่องหมาย `-` หรือ `_`
+- จัดเก็บงานที่ได้รับมอบหมาย โดยแบ่งตามหมายเลข Assignment
+- จัดเก็บรายงานในรูปแบบ PDF
+- จัดเก็บไฟล์ Cisco Packet Tracer ด้วยนามสกุล `.pkt`
 
 ### LABORATORY
-ใช้เก็บงานปฏิบัติการ โดยแยกตามครั้ง เช่น `LAB01/`, `LAB02/`
+- จัดเก็บไฟล์งานปฏิบัติการแยกตามหมายเลข LAB
+- จัดเก็บเอกสาร รายงาน และไฟล์ประกอบการทดลองให้เป็นหมวดหมู่
 
 ### CERTIFICATE
-ใช้เก็บใบประกาศนียบัตรหรือหลักฐานการผ่านหลักสูตรที่เกี่ยวข้องกับรายวิชา
+- จัดเก็บใบประกาศนียบัตรและหลักฐานการผ่านหลักสูตร
+- ควรจัดเก็บเป็นไฟล์ PDF หรือรูปภาพที่มีความชัดเจน
 
-## ตารางติดตามการส่งงาน
+### File Naming Convention
+- ใช้ภาษาอังกฤษและตัวเลขในการตั้งชื่อไฟล์
+- หลีกเลี่ยงการใช้ช่องว่างและอักขระพิเศษ
+- ใช้เครื่องหมาย `_` หรือ `-` เพื่อแบ่งคำ
+- ตั้งชื่อไฟล์ให้สื่อถึงเนื้อหาและหมายเลขงาน
 
-### Assignments
+---
 
-| รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ |
-|---|---|---|---|
-| ASS01 | Assignment 1 | - | Not Started |
-| ASS02 | Assignment 2 | - | Not Started |
-| ASS03 | Assignment 3 | - | Not Started |
+## 9. Workflow
 
-### Laboratory
+ขั้นตอนการดำเนินงานและติดตามการส่งงาน
 
-| รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ |
-|---|---|---|---|
-| LAB01 | Lab 1 | - | Not Started |
-| LAB02 | Lab 2 | - | Not Started |
+1. ตรวจสอบรายละเอียดและกำหนดส่งงานจากอาจารย์
+2. สร้างหรือเลือกโฟลเดอร์ให้ตรงกับประเภทของงาน
+3. ดำเนินการจัดทำงานตามที่ได้รับมอบหมาย
+4. อัปโหลดไฟล์ผลงานลงใน Repository
+5. ตรวจสอบความถูกต้องและความสมบูรณ์ของไฟล์
+6. อัปเดตสถานะในตาราง Task Tracking
+7. บันทึกสถานะ Submitted เมื่อส่งงานให้อาจารย์เรียบร้อยแล้ว
 
-### Certificates
+---
 
-| ลำดับ | หลักสูตร / กิจกรรม | สถาบัน | สถานะ |
-|---|---|---|---|
-| 1 | - | - | Not Started |
+## 10. Repository Maintenance
 
-สถานะ: `Completed` = ส่งแล้ว, `In Progress` = กำลังดำเนินการ, `Not Started` = ยังไม่เริ่ม
-
-## ข้อควรปฏิบัติ
-
-- ห้ามใช้ชื่อไฟล์หรือโฟลเดอร์เป็นภาษาไทยหรืออักขระพิเศษ
+- ตรวจสอบและอัปเดตความคืบหน้าของงานอย่างสม่ำเสมอ
+- จัดเก็บไฟล์ให้ตรงกับโครงสร้างที่กำหนด
 - ตรวจสอบไฟล์ก่อน Commit และ Push ทุกครั้ง
-- ส่งเฉพาะผลงานของตนเอง ไม่คัดลอกไฟล์งานของผู้อื่น
+- ไม่ลบหรือแก้ไขไฟล์ผลงานเดิมโดยไม่มีความจำเป็น
+- อัปเดต README.md เมื่อมีงานหรือกิจกรรมเพิ่มเติม
+
+---
+
+**CP352005 Computer Networks**  
+*Student Academic Portfolio & Assignment Tracking*  
+Khon Kaen University | Section 4
