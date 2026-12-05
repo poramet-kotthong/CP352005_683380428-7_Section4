@@ -50,7 +50,7 @@ CP352005_68XXXXXXX-X/
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Assignment 1: Introduction to Network Topology | PDF / MP4 / PNG | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01/) |
-| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF | 🟡 In Progress / Pending | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
+| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF/ PNG | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02/) |
 | **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
 
 ### 2. งานปฏิบัติการ (Laboratory)
